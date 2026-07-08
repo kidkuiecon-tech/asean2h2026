@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASEAN Macro Update - 2H2026 Outlook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Sarabun', 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        
+        .country-card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #e2e8f0;
+        }
+
+        .country-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px -4px rgba(15, 23, 42, 0.1);
+        }
+
+        .header-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-source {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-source:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+        }
+
+        .table-header {
+            background-color: #0b193c;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- Header -->
+    <header class="header-gradient text-white py-14 px-6 relative overflow-hidden shadow-2xl">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.15),transparent_45%)]"></div>
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-500/10 border border-blue-500/20 rounded-full text-blue-400 text-xs font-bold uppercase tracking-wider mb-4">
+                        <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+                        Research Publication
+                    </div>
+                    <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight italic uppercase">
+                        ASEAN <span class="gradient-text">2H2026</span> OUTLOOK
+                    </h1>
+                    <p class="text-slate-300 mt-3 text-lg md:text-xl font-medium max-w-2xl leading-relaxed">
+                        เศรษฐกิจยังยืดหยุ่น แต่โจทย์ใหญ่คือการบริหารเสถียรภาพ
+                    </p>
+                    
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <a href="https://bblasset.sharepoint.com/:b:/r/sites/EconUpdate_Research/Econ%20Research%20Publication/8.%20ASEAN%20Monthly%20Review/20260701%202H2026%20ASEAN%20Economic%20Review.pdf?csf=1&web=1&e=FKb3OJ" 
+                           target="_blank" 
+                           class="btn-source bg-blue-600 hover:bg-blue-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-file-pdf text-base"></i>
+                            ดูไฟล์ pdf (20260701 2H2026 ASEAN Economic Review.pdf)
+                        </a>
+                        <a href="https://bblasset.sharepoint.com/:w:/r/sites/EconUpdate_Research/Econ%20Research%20Publication/8.%20ASEAN%20Monthly%20Review/20260701%202H2026%20ASEAN%20Economic%20Review.docx?d=wb459c5f322a74bc2809f18677706acc2&csf=1&web=1&e=zo3REk" 
+                           target="_blank" 
+                           class="btn-source bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-lg flex items-center gap-2">
+                            <i class="fa-solid fa-file-word text-base"></i>
+                            ดูไฟล์ Word (20260701 2H2026 ASEAN Economic Review ย่อ ไทย.docx)
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-900/50 backdrop-blur-md border border-slate-700/50 p-6 rounded-2xl text-left lg:text-right min-w-[240px] shadow-lg">
+                    <p class="text-xs font-bold text-blue-400 uppercase tracking-widest mb-1">เอกสารอ้างอิงหลัก</p>
+                    <p class="text-base font-bold text-white">2H2026 ASEAN Economic Review.docx</p>
+                    <div class="h-px bg-slate-700/50 my-3"></div>
+                    <p class="text-xs text-slate-400">ปรับปรุงข้อมูลล่าสุด: 1 กรกฎาคม 2026</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-12 px-6">
+        
+        <!-- SECTION: REGIONAL OVERVIEW -->
+        <section class="mb-14 bg-white p-8 md:p-10 rounded-3xl shadow-sm border border-slate-200 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-slate-50 rounded-bl-full -z-0"></div>
+            
+            <div class="flex items-center gap-3 mb-8 relative z-10">
+                <div class="h-10 w-2.5 bg-blue-600 rounded-full"></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">ภาพรวมภูมิภาค (REGIONAL OVERVIEW)</h2>
+            </div>
+            
+            <div class="relative z-10 space-y-6 text-slate-700 leading-relaxed text-base">
+                <p>
+                    เศรษฐกิจอาเซียนในครึ่งหลังของปี 2026 ควรถูกมองผ่านกรอบ <span class="font-bold text-slate-900">“ความยืดหยุ่นของการเติบโต เทียบกับการบริหารเสถียรภาพ” (Growth Resilience versus Stability Management)</span> กล่าวคือ พื้นฐานการเติบโตของภูมิภาคยังไม่ได้อ่อนแอลงอย่างมีนัยสำคัญ แต่ความท้าทายกำลังเปลี่ยนจากคำถามว่า “เศรษฐกิจยังโตได้หรือไม่” ไปสู่คำถามว่า “ประเทศใดสามารถรักษาสมดุลระหว่างการเติบโต เงินเฟ้อ ค่าเงิน และความเชื่อมั่นของนักลงทุนได้ดีที่สุด”
+                </p>
+                <p>
+                    แรงหนุนหลักของอาเซียนยังมาจากการส่งออกสินค้าอิเล็กทรอนิกส์และเทคโนโลยี การลงทุนโดยตรงจากต่างประเทศ (Foreign Direct Investment: FDI) และบทบาทที่เพิ่มขึ้นในห่วงโซ่อุปทานโลก โดยเฉพาะกลุ่มปัญญาประดิษฐ์ (Artificial Intelligence: AI), ศูนย์ข้อมูล (Data Centers), เซมิคอนดักเตอร์ (Semiconductors), การผลิตอิเล็กทรอนิกส์ (Electronics Manufacturing), บริการคลาวด์ (Cloud Services) และห่วงโซ่อุปทานยานยนต์ไฟฟ้า (EV Supply Chain) ปัจจัยเหล่านี้ทำให้อาเซียนไม่ได้เป็นเพียงฐานการผลิตต้นทุนต่ำ แต่กำลังถูกยกระดับเป็นส่วนหนึ่งของโครงสร้างเศรษฐกิจเทคโนโลยีโลก
+                </p>
+                <p>
+                    อย่างไรก็ตาม ภาพรวมที่ดูแข็งแรงยังถูกท้าทายจากแรงกดดันด้านเสถียรภาพหลายด้าน ทั้งความไม่แน่นอนของนโยบายการเงินสหรัฐฯ เงินดอลลาร์ฯ ที่แข็งค่า ความผันผวนของผลตอบแทนพันธบัตรสหรัฐฯ ความเสี่ยงภูมิรัฐศาสตร์ ราคาพลังงาน และข้อจำกัดทางการคลังภายในประเทศ แรงกดดันเหล่านี้ส่งผ่านมายังค่าเงิน เงินเฟ้อ ต้นทุนทางการเงิน และความเชื่อมั่นของภาคครัวเรือนและภาคธุรกิจโดยตรง
+                </p>
+                <p>
+                    ในด้านเงินเฟ้อ แรงกดดันจากพลังงานอาจเริ่มผ่อนคลายตามราคาน้ำมันที่อ่อนตัวลง แต่ความเสี่ยงกำลังเปลี่ยนไปสู่ราคาอาหารและสภาพภูมิอากาศ โดยเฉพาะปรากฏการณ์เอลนีโญ (El Niño) ซึ่งอาจกระทบผลผลิตเกษตร ปริมาณน้ำ ราคาอาหาร และต้นทุนการผลิต ประเทศที่พึ่งพาการนำเข้าอาหารสูงหรือมีอาหารน้ำหนักมากในตะกร้าเงินเฟ้อจะเปราะบางเป็นพิเศษ ขณะที่ประเทศที่พึ่งพาพลังน้ำ (Hydropower) สูง เช่น เวียดนาม อาจเผชิญความเสี่ยงด้านเสถียรภาพไฟฟ้าหากภาวะแห้งแล้งรุนแรงขึ้น
+                </p>
+                <p>
+                    อีกประเด็นสำคัญคือ ดุลบัญชีเดินสะพัด (Current Account) ซึ่งไม่ควรถูกตีความเพียงว่าเกินดุลหรือขาดดุลมากน้อยเพียงใด แต่ควรพิจารณา “คุณภาพของที่มา” หากการขาดดุลเกิดจากการนำเข้าพลังงาน การบริโภค หรือการขยายตัวทางการคลัง อาจสะท้อนความเปราะบางเชิงโครงสร้าง (Structural Weakness) แต่หากเกิดจากการนำเข้าเครื่องจักร สินค้าทุน ส่วนประกอบอิเล็กทรอนิกส์ หรือสินค้าขั้นกลางเพื่อรองรับการลงทุน อาจเป็นเพียง <span class="font-semibold text-slate-900">การเร่งนำเข้าในช่วงเปลี่ยนผ่าน (Transitional Import Leakage)</span> ก่อนที่การลงทุนจะเปลี่ยนเป็นกำลังการผลิตและรายได้ส่งออกในอนาคต
+                </p>
+                <p>
+                    ในเชิงนโยบายการเงิน ธนาคารกลางอาเซียนกำลังเข้าสู่ช่วง “ประคองสมดุล” มากกว่าการผ่อนคลายแบบชัดเจน เพราะต้องเผชิญโจทย์สามทางพร้อมกัน คือ การเติบโต เงินเฟ้อ และเสถียรภาพค่าเงิน (Growth–Inflation–FX Trilemma) การลดดอกเบี้ยเร็วเกินไปอาจช่วยเศรษฐกิจระยะสั้น แต่หากค่าเงินยังอ่อน เงินเฟ้ออาหารยังสูง หรือ Fed ยังตึงตัว อาจนำไปสู่เงินทุนไหลออก ค่าเงินอ่อน และเงินเฟ้อนำเข้า (Imported Inflation) กลับมากดดันเศรษฐกิจอีกครั้ง
+                </p>
+                <p>
+                    โดยรวม อาเซียนยังมีความน่าสนใจเชิงโครงสร้าง แต่ต้องคัดเลือกมากขึ้น ประเทศที่ได้ประโยชน์ชัดเจนจากวัฏจักร AI และ FDI คุณภาพสูง เช่น มาเลเซีย สิงคโปร์ และเวียดนาม จะโดดเด่นกว่าในเชิงการยกระดับห่วงโซ่อุปทาน ขณะที่อินโดนีเซียมีศักยภาพจากอุปสงค์ในประเทศแต่ต้องเร่งฟื้นความเชื่อมั่น ส่วนไทยและฟิลิปปินส์ยังต้องพิสูจน์ความแข็งแรงของการฟื้นตัวภายใต้ข้อจำกัดด้านการเมือง เงินเฟ้อ และพื้นที่ทางการคลัง
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION: ECONOMIC PROJECTIONS FROM image_cba144.png -->
+        <section class="mb-14">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="h-10 w-2.5 bg-indigo-700 rounded-full"></div>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">ประมาณการเศรษฐกิจ (ECONOMIC PROJECTIONS)</h2>
+            </div>
+            
+            <div class="bg-slate-50 p-4 mb-6 rounded-2xl border border-slate-200 text-xs text-slate-600 flex items-center gap-2">
+                <i class="fa-solid fa-image text-slate-400 text-lg"></i>
+                <span>ข้อมูลสถิติและตัวเลขคาดการณ์อ้างอิงตามตารางสรุปผลลัพธ์จาก <strong>image_cba144.png</strong></span>
+            </div>
+
+            <!-- Grid Layout representing the exact 4 blocks in image_cba144.png -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Block 1: GDP Growth (%) -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="table-header px-5 py-4 font-bold flex justify-between items-center">
+                        <span>GDP Growth (%)</span>
+                        <div class="flex gap-12 text-sm">
+                            <span class="w-10 text-right">2025</span>
+                            <span class="w-14 text-right">2026(f)</span>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-slate-100 text-sm">
+                        <div class="flex justify-between px-5 py-3 bg-slate-50/50 font-bold text-slate-900">
+                            <span>World</span>
+                            <div class="flex gap-12">
+                                <span class="w-10 text-right">3.4</span>
+                                <span class="w-14 text-right">3.4</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇮🇩 Indonesia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">5.1</span>
+                                <span class="w-14 text-right text-indigo-600">5.0</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇲🇾 Malaysia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">4.7</span>
+                                <span class="w-14 text-right text-indigo-600">4.3</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇵🇭 Philippines</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">4.4</span>
+                                <span class="w-14 text-right text-indigo-600">4.1</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇸🇬 Singapore</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">3.5</span>
+                                <span class="w-14 text-right text-indigo-600">3.5</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇹🇭 Thailand</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">2.4</span>
+                                <span class="w-14 text-right text-indigo-600">2.3</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇻🇳 Vietnam</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">8.0</span>
+                                <span class="w-14 text-right text-indigo-600">7.1</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 2: Inflation (%) -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="table-header px-5 py-4 font-bold flex justify-between items-center">
+                        <span>Inflation (%)</span>
+                        <div class="flex gap-12 text-sm">
+                            <span class="w-10 text-right">2025</span>
+                            <span class="w-14 text-right">2026(f)</span>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-slate-100 text-sm">
+                        <div class="flex justify-between px-5 py-3 bg-slate-50/50 font-bold text-slate-900">
+                            <span>World</span>
+                            <div class="flex gap-12">
+                                <span class="w-10 text-right">4.1</span>
+                                <span class="w-14 text-right">4.4</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇮🇩 Indonesia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">1.9</span>
+                                <span class="w-14 text-right text-indigo-600">3.0</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇲🇾 Malaysia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">1.4</span>
+                                <span class="w-14 text-right text-indigo-600">1.5-2.5</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇵🇭 Philippines</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">1.7</span>
+                                <span class="w-14 text-right text-indigo-600">6.4</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇸🇬 Singapore</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">0.9</span>
+                                <span class="w-14 text-right text-indigo-600">1.5-2.5</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇹🇭 Thailand</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">-0.1</span>
+                                <span class="w-14 text-right text-indigo-600">2.8</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇻🇳 Vietnam</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">3.3</span>
+                                <span class="w-14 text-right text-indigo-600">4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 3: Export Growth (%) -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="table-header px-5 py-4 font-bold flex justify-between items-center">
+                        <span>Export Growth (%)</span>
+                        <div class="flex gap-12 text-sm">
+                            <span class="w-10 text-right">2025</span>
+                            <span class="w-14 text-right">2026(f)</span>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-slate-100 text-sm">
+                        <div class="flex justify-between px-5 py-3 bg-slate-50/50 font-bold text-slate-900">
+                            <span>World</span>
+                            <div class="flex gap-12">
+                                <span class="w-10 text-right">3.6</span>
+                                <span class="w-14 text-right">2.3</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇮🇩 Indonesia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">7.0</span>
+                                <span class="w-14 text-right text-indigo-600">2.5</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇲🇾 Malaysia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">6.4</span>
+                                <span class="w-14 text-right text-indigo-600">8.6</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇵🇭 Philippines</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">9.8</span>
+                                <span class="w-14 text-right text-indigo-600">3.0</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇸🇬 Singapore</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">7.8</span>
+                                <span class="w-14 text-right text-indigo-600">6.1</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇹🇭 Thailand</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">9.2</span>
+                                <span class="w-14 text-right text-indigo-600">10.2</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇻🇳 Vietnam</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">16.9</span>
+                                <span class="w-14 text-right text-indigo-600">8.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 4: Market Consensus Policy Rate (%) -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                    <div class="table-header px-5 py-4 font-bold flex justify-between items-center">
+                        <span>Market Consensus Policy Rate (%)</span>
+                        <div class="flex gap-12 text-sm">
+                            <span class="w-10 text-right">2025</span>
+                            <span class="w-14 text-right">2026(f)</span>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-slate-100 text-sm">
+                        <div class="flex justify-between px-5 py-3 bg-slate-50/50 font-bold text-slate-900">
+                            <span>World</span>
+                            <div class="flex gap-12">
+                                <span class="w-10 text-right">-</span>
+                                <span class="w-14 text-right">-</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇮🇩 Indonesia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">4.75</span>
+                                <span class="w-14 text-right text-indigo-600">6.00</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇲🇾 Malaysia</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">2.75</span>
+                                <span class="w-14 text-right text-indigo-600">2.75</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇵🇭 Philippines</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">4.50</span>
+                                <span class="w-14 text-right text-indigo-600">5.00</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇸🇬 Singapore</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">-</span>
+                                <span class="w-14 text-right text-indigo-600">-</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇹🇭 Thailand</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">1.25</span>
+                                <span class="w-14 text-right text-indigo-600">1.00</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between px-5 py-3 hover:bg-slate-50">
+                            <span class="flex items-center gap-2">🇻🇳 Vietnam</span>
+                            <div class="flex gap-12 text-slate-700 font-medium">
+                                <span class="w-10 text-right">4.50</span>
+                                <span class="w-14 text-right text-indigo-600">4.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COUNTRY SPECIFIC MACRO & POLICY -->
+        <div class="flex items-center gap-3 mb-8">
+            <div class="h-10 w-2.5 bg-slate-900 rounded-full"></div>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">แนวโน้มรายประเทศ (COUNTRY OUTLOOK)</h2>
+        </div>
+
+        <!-- 1. INDONESIA -->
+        <section class="country-card mb-8">
+            <div class="bg-red-600 h-2 w-full"></div>
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇮🇩</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">อินโดนีเซีย</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Indonesia Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        โตได้จากอุปสงค์ในประเทศ แต่ต้องเร่งฟื้นความเชื่อมั่น
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        เศรษฐกิจอินโดนีเซียยังมีแรงส่งจากการบริโภคในประเทศ รายจ่ายภาครัฐ และกิจกรรมที่เกี่ยวข้องกับสินค้าโภคภัณฑ์ เช่น ถ่านหิน นิกเกิล และทองแดง โดย GDP ปี 2026 ยังมีโอกาสขยายตัวราว 5% อย่างไรก็ตาม แรงหนุนบางส่วนในช่วงต้นปีมาจากปัจจัยชั่วคราว เช่น การใช้จ่ายภาครัฐและการบริโภคช่วงเทศกาล ทำให้ครึ่งหลังของปีอาจเห็นแรงส่งชะลอลงบ้าง
+                    </p>
+                    <p>
+                        จุดเปราะบางสำคัญคือค่าเงินรูเปียห์ (Rupiah: IDR) และความเชื่อมั่นต่อนโยบายเศรษฐกิจ เพราะอินโดนีเซียอ่อนไหวต่อเงินทุนต่างชาติ ภาวะการระดมทุนจากต่างประเทศ (External Funding Conditions) และความกังวลด้านฐานะการคลังมากกว่าหลายประเทศในภูมิภาค ดังนั้น ธนาคารกลางอินโดนีเซีย (Bank Indonesia: BI) จึงยังต้องให้ความสำคัญกับเสถียรภาพค่าเงินมากกว่าการเร่งกระตุ้นเศรษฐกิจในระยะสั้น
+                    </p>
+                    <p class="bg-red-50/70 p-4 rounded-xl border-l-4 border-red-500 font-medium text-slate-800">
+                        มุมมองต่ออินโดนีเซียจึงเป็น การเติบโตยังมีฐานรองรับ แต่ตลาดต้องการความชัดเจนด้านนโยบายมากขึ้น หากรัฐบาลสามารถฟื้นความน่าเชื่อถือทางนโยบาย (Policy Credibility) และรักษาวินัยการคลังได้ อินโดนีเซียยังมีโอกาสถูกประเมินมูลค่าใหม่ (Re-rating) จากฐานความเชื่อมั่นที่ต่ำในช่วงก่อนหน้า
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. MALAYSIA -->
+        <section class="country-card mb-8">
+            <div class="bg-blue-600 h-2 w-full"></div>
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇲🇾</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">มาเลเซีย</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Malaysia Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        ได้แรงหนุนจาก AI, E&E และสถานะพลังงานที่แข็งแรงกว่า
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        มาเลเซียเป็นหนึ่งในประเทศที่ได้ประโยชน์ชัดเจนจากวัฏจักร AI และอุตสาหกรรมไฟฟ้าและอิเล็กทรอนิกส์ (Electrical and Electronics: E&E) โดยเฉพาะการผลิตเซมิคอนดักเตอร์ขั้นปลายน้ำ เช่น การประกอบ ทดสอบ และบรรจุชิป (Back-end Semiconductor Manufacturing) ซึ่งช่วยเพิ่มกำลังการส่งออกและมูลค่าเพิ่มในประเทศตามวัฏจักรเทคโนโลยี
+                    </p>
+                    <p>
+                        เงินเฟ้อของมาเลเซียยังอยู่ในระดับที่บริหารจัดการได้เมื่อเทียบกับหลายประเทศในอาเซียน ส่วนหนึ่งมาจากมาตรการอุดหนุนและควบคุมราคาพลังงาน โดยเฉพาะน้ำมัน RON95 ทำให้แรงกระแทกต่อครัวเรือนยังจำกัด อย่างไรก็ตาม ต้นทุนดังกล่าวแลกมาด้วยภาระทางการคลัง และความเสี่ยงจะเพิ่มขึ้นหากราคาพลังงานหรือราคาอาหารกลับมากดดันอีกครั้ง
+                    </p>
+                    <p>
+                        ด้านนโยบายการเงิน ธนาคารกลางมาเลเซีย (Bank Negara Malaysia: BNM) มีแนวโน้มคงดอกเบี้ยด้วยท่าทีระมัดระวัง (On Hold / Neutral Bias) เพราะเงินเฟ้อยังไม่รุนแรงพอให้ต้องเร่งขึ้นดอกเบี้ย ขณะที่เศรษฐกิจยังมีแรงส่งจากการส่งออก E&E พลังงาน การท่องเที่ยว และฐานการส่งออกที่หลากหลาย
+                    </p>
+                    <p class="bg-blue-50/70 p-4 rounded-xl border-l-4 border-blue-500 font-medium text-slate-800">
+                        ความเสี่ยงสำคัญของมาเลเซียอยู่ที่การเมืองก่อนเลือกตั้ง และโอกาสที่การปฏิรูปด้านเงินอุดหนุนหรือฐานภาษีจะถูกชะลอเพื่อลดแรงกดดันทางการเมือง หากรัฐบาลยังรักษาสมดุลระหว่างการเติบโต วินัยการคลัง และค่าครองชีพได้ มาเลเซียจะยังเป็นหนึ่งในเศรษฐกิจอาเซียนที่มีภาพระยะกลางค่อนข้างแข็งแรง
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PHILIPPINES -->
+        <section class="country-card mb-8">
+            <div class="bg-yellow-400 h-2 w-full"></div>
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇵🇭</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">ฟิลิปปินส์</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Philippines Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        การเติบโตชะลอ ขณะที่เงินเฟ้ออาหารและการคลังเป็นข้อจำกัด
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        ฟิลิปปินส์เป็นประเทศที่ภาพเศรษฐกิจปี 2026 อ่อนแอกว่าหลายประเทศในอาเซียน โดยคาดว่า GDP จะขยายตัวราว 4.0% สะท้อนแรงกดดันพร้อมกันจากค่าครองชีพที่สูง การบริโภคครัวเรือนที่ชะลอลง และแรงขับเคลื่อนจากภาครัฐที่ลดลง
+                    </p>
+                    <p>
+                        จุดเปราะบางสำคัญคือเงินเฟ้ออาหาร (Food Inflation) เพราะฟิลิปปินส์พึ่งพาการนำเข้าอาหารสูง และข้าวมีน้ำหนักมากในตะกร้าดัชนีราคาผู้บริโภค (Consumer Price Index: CPI) ภาวะเอลนีโญจึงอาจกระทบทั้งผลผลิต ราคาอาหาร และรายได้ที่แท้จริงของครัวเรือน แม้ราคาน้ำมันที่ลดลงจะช่วยบรรเทาต้นทุนขนส่งและการนำเข้า แต่ผลบวกอาจถูกหักล้างด้วยราคาอาหาร ปุ๋ย ค่าไฟฟ้า และค่าเงินเปโซที่อ่อนค่า
+                    </p>
+                    <p>
+                        อีกแรงกดดันมาจากภาครัฐ หลังข้อกล่าวหาทุจริตในโครงการควบคุมน้ำท่วมทำให้รัฐบาลต้องตรวจสอบโครงการโครงสร้างพื้นฐานและเพิ่มความเข้มงวดในการใช้จ่าย ส่งผลให้แรงกระตุ้นจากการลงทุนภาครัฐอาจลดลงในช่วงที่เศรษฐกิจต้องการแรงพยุง
+                    </p>
+                    <p class="bg-amber-50/70 p-4 rounded-xl border-l-4 border-amber-500 font-medium text-slate-800">
+                        มุมมองต่อฟิลิปปินส์จึงเป็น เศรษฐกิจยังมีศักยภาพระยะยาวจากประชากรและภาคบริการ แต่ระยะสั้นถูกจำกัดด้วยเงินเฟ้อ ค่าเงิน และพื้นที่ทางการคลัง ทำให้ธนาคารกลางฟิลิปปินส์ (Bangko Sentral ng Pilipinas: BSP) อาจต้องให้น้ำหนักกับเสถียรภาพราคาและค่าเงินมากกว่าการผ่อนคลายนโยบาย
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SINGAPORE -->
+        <section class="country-card mb-8 border-t-8 border-red-500">
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇸🇬</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">สิงคโปร์</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Singapore Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        ฐานคุณภาพของภูมิภาค และผู้รับประโยชน์จากเทคโนโลยี
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        สิงคโปร์ยังเป็นฐานคุณภาพ (Quality Anchor) ของอาเซียน จากดุลบัญชีเดินสะพัดที่แข็งแกร่ง ฐานะการคลังที่มั่นคง และกรอบนโยบายที่มีความน่าเชื่อถือ เมื่อเทียบกับประเทศอื่น สิงคโปร์มีพื้นที่ทางการคลัง (Fiscal Buffer) สูงกว่า แม้จะพึ่งพาการนำเข้าอาหารและพลังงานในระดับสูง
+                    </p>
+                    <p>
+                        ในวัฏจักร AI สิงคโปร์ได้รับประโยชน์จากการส่งออกเซมิคอนดักเตอร์ เครื่องจักรความแม่นยำสูง และบริการที่เกี่ยวข้องกับเทคโนโลยี โดยเอกสารระบุว่าการส่งออกสินค้าอิเล็กทรอนิกส์ของสิงคโปร์ขยายตัวมากกว่า 60% เมื่อเทียบกับปีก่อนในช่วงต้นปี 2026 จากอุปสงค์ด้าน AI ที่แข็งแกร่ง
+                    </p>
+                    <p>
+                        อย่างไรก็ตาม เศรษฐกิจสิงคโปร์ยังอ่อนไหวต่อวัฏจักรการค้าโลก ต้นทุนพลังงาน และภาคบริการที่เกี่ยวข้องกับการท่องเที่ยวและการบริโภค แต่ด้วยกรอบนโยบายที่ใช้ค่าเงินเป็นเครื่องมือหลักผ่านธนาคารกลางสิงคโปร์ (Monetary Authority of Singapore: MAS) และกรอบ S$NEER Policy Band สิงคโปร์มีความสามารถในการดูแลเงินเฟ้อนำเข้าได้ดีกว่าหลายประเทศ
+                    </p>
+                    <p class="bg-slate-50 p-4 rounded-xl border-l-4 border-slate-500 font-medium text-slate-800">
+                        มุมมองต่อสิงคโปร์จึงเป็น เศรษฐกิจคุณภาพสูง เติบโตไม่หวือหวาเท่าประเทศฐานการผลิต แต่มีเสถียรภาพและความน่าเชื่อถือสูงที่สุดประเทศหนึ่งในภูมิภาค
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. THAILAND -->
+        <section class="country-card mb-8 border-t-8 border-blue-900">
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇹🇭</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">ไทย</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Thailand Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        ฟื้นตัวแม้ไม่ทั่วถึง
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        ไทยยังเป็นเศรษฐกิจที่ฟื้นตัวจากการบริโภคบางส่วน มาตรการภาครัฐ และโอกาสจากการลงทุนในศูนย์ข้อมูล (Data Centers) แต่การเติบโตยังต่ำกว่าศักยภาพระยะยาว โดยในปีนี้ Driver หลักมาจากการลงทุน
+                    </p>
+                    <p>
+                        ในด้านภาคต่างประเทศ ไทยยังมีดุลบัญชีเดินสะพัดเกินดุลเป็นกันชนบางส่วน แต่คุณภาพของดุลเริ่มเปลี่ยนไป เพราะการนำเข้าวัตถุดิบ สินค้าขั้นกลาง อุปกรณ์อิเล็กทรอนิกส์ เชื้อเพลิง และสินค้าทุนเพิ่มขึ้นเร็วกว่าการส่งออกในบางช่วง ซึ่งอาจสะท้อนทั้งแรงกดดันจากพลังงานและการนำเข้าเพื่อรองรับการลงทุนในรอบใหม่
+                    </p>
+                    <p>
+                        ความเสี่ยงหลักของไทยอยู่ที่ความต่อเนื่องของงบประมาณ การเบิกจ่ายลงทุนภาครัฐ และคุณภาพของมาตรการกระตุ้นเศรษฐกิจ หากการเมืองทำให้โครงการล่าช้า ผลกระทบจะสะท้อนผ่านการลงทุนภาครัฐที่ต่ำกว่าคาด ความเชื่อมั่นภาคธุรกิจ และตัวคูณทางการคลัง (Fiscal Multiplier) ที่ลดลง
+                    </p>
+                    <p class="bg-slate-50 p-4 rounded-xl border-l-4 border-slate-700 font-medium text-slate-800">
+                        มุมมองต่อไทยจึงเป็น การฟื้นตัวแบบระมัดระวัง (Cautious Recovery) โดยปัจจัยชี้ขาดคือความชัดเจนของนโยบาย ความสามารถในการเร่งลงทุนภาครัฐ การดึง FDI คุณภาพสูง และการยกระดับฐานการผลิตเดิมไปสู่กิจกรรมที่มีมูลค่าเพิ่มสูงขึ้น
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. VIETNAM -->
+        <section class="country-card border-t-8 border-yellow-600">
+            <div class="p-6 md:p-8">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">🇻🇳</span>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900">เวียดนาม</h2>
+                            <p class="text-xs text-slate-400 uppercase tracking-widest mt-0.5">Vietnam Outlook</p>
+                        </div>
+                    </div>
+                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">
+                        ผู้นำการเติบโตจาก FDI และห่วงโซ่เทคโนโลยี แต่ต้องบริหารต้นทุนระยะสั้น
+                    </span>
+                </div>
+                
+                <div class="text-sm text-slate-700 leading-relaxed space-y-4">
+                    <p>
+                        เวียดนามยังเป็นผู้นำการเติบโตของอาเซียนในปี 2026 โดยเอกสารระบุว่า GDP ทั้งปีมีแนวโน้มขยายตัวราว 7.1% จากแรงหนุนของการผลิต การก่อสร้าง การส่งออก การลงทุนโครงสร้างพื้นฐาน และโครงการลงทุนขนาดใหญ่
+                    </p>
+                    <p>
+                        การส่งออกยังเป็นแรงขับเคลื่อนสำคัญ โดยตัวเลขเดือนมิถุนายนขยายตัว 28.1% YoY เร่งจาก 18.0% ในเดือนก่อนหน้า นำโดยกลุ่มคอมพิวเตอร์และอิเล็กทรอนิกส์ที่โต 60.8%, เครื่องจักรและอุปกรณ์โต 30.5% และโทรศัพท์กับชิ้นส่วนโต 18.6% สะท้อนว่าเวียดนามได้แรงหนุนโดยตรงจากห่วงโซ่อุปทานเทคโนโลยีและความต้องการสินค้าเกี่ยวข้องกับ AI
+                    </p>
+                    <p>
+                        อย่างไรก็ตาม การเติบโตที่เร่งขึ้นมีต้นทุนระยะสั้น คือการนำเข้าที่เพิ่มขึ้นเร็ว เนื่องจากเวียดนามต้องนำเข้าชิ้นส่วนอิเล็กทรอนิกส์ เครื่องจักร วัตถุดิบ และสินค้าทุนเพื่อรองรับการผลิตและการลงทุนใหม่ โดยการนำเข้าในครึ่งแรกปี 2026 โต 26.4% YoY และส่งผลให้ดุลการค้าอ่อนลงในระยะสั้น
+                    </p>
+                    <p class="bg-amber-50/70 p-4 rounded-xl border-l-4 border-amber-500 font-medium text-slate-800">
+                        ดังนั้น ภาพของเวียดนามจึงไม่ใช่ความอ่อนแอ แต่เป็น ต้นทุนของการยกระดับกำลังการผลิต (Productive Investment) หากการนำเข้าในวันนี้สามารถเปลี่ยนเป็นกำลังการผลิต ผลิตภาพ และรายได้ส่งออกในอนาคต เวียดนามจะยังเป็นหนึ่งในผู้ชนะสำคัญของวัฏจักร AI และการย้ายฐานการผลิตในภูมิภาค
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: STRATEGIC SUMMARY -->
+        <section class="mt-14 bg-slate-900 text-slate-300 p-8 md:p-10 rounded-3xl relative overflow-hidden shadow-xl">
+            <div class="absolute right-0 top-0 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl"></div>
+            
+            <h3 class="text-xl md:text-2xl font-bold text-white mb-6 flex items-center gap-2 relative z-10">
+                <i class="fa-solid fa-bullseye text-blue-400"></i> สรุป (SUMMARY)
+            </h3>
+            
+            <div class="text-sm leading-relaxed space-y-4 relative z-10 text-slate-300">
+                <p>
+                    อาเซียนในครึ่งหลังของปี 2026 ยังมีภาพการเติบโตที่ยืดหยุ่น แต่ความแตกต่างรายประเทศจะสำคัญมากขึ้นกว่าเดิม กลยุทธ์ต่อภูมิภาคจึงควรเปลี่ยนจากการมองอาเซียนเป็นกลุ่มเดียว ไปสู่การคัดเลือกประเทศตามคุณภาพของการเติบโต เสถียรภาพภายนอก พื้นที่ทางการคลัง และความสามารถในการเปลี่ยน FDI ให้เป็นมูลค่าเพิ่มในประเทศ
+                </p>
+                <p>
+                    ประเทศที่ดูได้เปรียบเชิงโครงสร้างคือ มาเลเซีย สิงคโปร์ และเวียดนาม จากบทบาทในห่วงโซ่ AI, E&E และ FDI คุณภาพสูง อินโดนีเซียยังมีศักยภาพจากอุปสงค์ภายในประเทศและโอกาสฟื้นความเชื่อมั่น ขณะที่ประเทศไทยดูแม้จะไม่หวือหวาแต่เศรษฐกิจไม่กระชากแรงเมื่อเทียบกับประเทศอื่น ส่วนฟิลิปปินส์ยังต้องพิสูจน์ว่าการฟื้นตัวสามารถก้าวข้ามข้อจำกัดด้านการเมือง เงินเฟ้อ ได้มากเพียงใด
+                </p>
+                <p class="text-white font-bold text-base border-t border-slate-800 pt-4 mt-4">
+                    แกนหลักของ ASEAN Outlook รอบนี้จึงไม่ใช่ “ภูมิภาคจะโตหรือไม่” แต่คือ “ประเทศใดสามารถเปลี่ยนแรงส่งจากเทคโนโลยีและ FDI ให้เป็นการเติบโตที่มีเสถียรภาพได้จริง”
+                </p>
+            </div>
+            
+            <div class="h-px bg-slate-800 my-6"></div>
+            
+            <div class="text-xs text-slate-500 flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                <span>สรุปบทความวิจัยเศรษฐกิจ: <strong class="text-slate-400">20260701 2H2026 ASEAN Economic Review ย่อ ไทย.docx</strong></span>
+                <span>แหล่งข้อมูลตารางตัวเลข: <strong class="text-slate-400">Bloomberg, Central Banks, HSBC, CGSI, UOB</strong></span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 py-12 px-6 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="flex justify-center gap-3 mb-6">
+                <span class="px-2.5 py-1 bg-red-950/80 text-red-400 border border-red-900/50 text-[10px] font-bold rounded-full tracking-wider uppercase">CONFIDENTIAL</span>
+                <span class="px-2.5 py-1 bg-blue-950/80 text-blue-400 border border-blue-900/50 text-[10px] font-bold rounded-full tracking-wider uppercase">INTERNAL USE ONLY</span>
+            </div>
+            <p class="text-xs md:text-sm">
+                © 2026 ASEAN Macro Insights & Research. Prepared and formatted specifically for internal policy compilation.
+            </p>
+            <p class="text-[10px] text-slate-700 mt-2">
+                This document is intended for research dissemination only. External usage or reproduction is strictly prohibited.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
